@@ -2,7 +2,7 @@ The cheap RFID reader I got from China doesn't need any installation. It identif
 
 In my case the vendor ID is: `ffff` and product ID is: `0035`
 
-**If your vendor and product is different, the code must be altered** (sorry, this could be configured of course)
+**If your vendor and product is different, the code must be altered** (sorry, this could be a configuration of course)
 
 ## Test
 
