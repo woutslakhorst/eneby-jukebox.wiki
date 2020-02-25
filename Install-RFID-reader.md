@@ -4,9 +4,13 @@ In my case the vendor ID is: `ffff` and product ID is: `0035`
 
 **If your vendor and product is different, the code must be altered** (sorry, this could be a configuration of course)
 
-## Test
+## Test device
 
 To test the reader, just ssh into the Pi (or use screen and keyboard) and scan a RFID card, it'll output the card number on the screen followed by a newline.
+
+## Make HID device accessible
+
+For the software to access a HID device, it must be added to `/etc/udev/rules.d`. Basically you'll be eavesdropping to keyboard input... There's an example file in this repo called `50-usb-rfid-reader.rules`.
 
 ## Mac curiosity
 
