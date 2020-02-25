@@ -1,1 +1,2 @@
-Welcome to the eneby-jukebox wiki!
+- [Setup Raspberry Pi](../setup-raspberry-pi)
+- [Install Music Player](../install-music-player)
