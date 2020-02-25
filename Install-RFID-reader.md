@@ -1,4 +1,4 @@
-The cheap RFID reader I got from China doesn't need any installation. It identifies itself as keyboard (HID device). In order to use it, you must find the vendor ID and device ID. When plugged into my Mac I could find it with the `lsusb` utility. For the raspberry I used the script from https://github.com/balag3/RFID_reader.
+The cheap RFID reader I got from China doesn't need any installation. It identifies itself as keyboard (HID device). In order to use it, you must find the vendor ID and device ID. When plugged into my Mac I could find it with the `lsusb` utility. For the raspberry I used the script from https://github.com/balag3/RFID_reader. (added as rfid.py in the repo)
 
 In my case the vendor ID is: `ffff` and product ID is: `0035`
 
