@@ -1,2 +1,2 @@
-- [Setup Raspberry Pi](../setup-raspberry-pi)
-- [Install Music Player](../install-music-player)
+- [Setup Raspberry Pi](setup-raspberry-pi)
+- [Install Music Player](install-music-player)
