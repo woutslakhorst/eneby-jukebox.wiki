@@ -1,5 +1,3 @@
-# Setup raspberry pi
-
 There're lots of resources online on how to setup your raspberry pi. This is by no means an exhaustive manual, just a little help to get you started with some useful links. I work on a Mac, so some of the stuff might not work for you...
 
 ## Image
