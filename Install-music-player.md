@@ -13,7 +13,7 @@ in short:
 
 ## Extensions
 
-Mopidy requires extensions, backend and frontend (https://mopidy.com/ext/). I installed the *spotify* backend and the *Mopidy-Musicbox-Webclient* frontend.
+Mopidy requires extensions, backend and frontend (https://mopidy.com/ext/). I installed the *spotify* backend and the *Mopidy-Musicbox-Webclient* frontend. After installing the spotify backend it must also be configured. This can be found on the extension page.
 
 ## Web access
 
@@ -22,3 +22,5 @@ Mopidy will, by default, only be accessible on localhost(:6680). Since it won't 
 ```
 ssh pi@host -L 6680:localhost:6680
 ```
+
+You can use the web client to test sound and to control the volume.
