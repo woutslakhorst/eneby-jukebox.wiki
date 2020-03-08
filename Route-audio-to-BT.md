@@ -10,6 +10,22 @@ Bluealsa needs to be installed:
 sudo apt-get install bluealsa
 ```
 
+## Pair
+
+```
+sudo bluetoothctl
+```
+
+```
+scan on/off
+```
+
+```
+pair FC:58:FA:BF:54:1A
+```
+
+check https://www.raspberrypi.org/forums/viewtopic.php?t=214373
+
 ## Configure
 
 Add the following to `/etc/asound.conf`:
