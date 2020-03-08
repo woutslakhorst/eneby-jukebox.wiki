@@ -32,3 +32,7 @@ ssh pi@host -L 6680:localhost:6680
 ```
 
 You can use the web client to test sound and to control the volume.
+
+## Credentials
+
+Only one client_id and secret can be active through the mopidy proxy. If you have multiple jukeboxes, make sure to copy the client_id and secret.
