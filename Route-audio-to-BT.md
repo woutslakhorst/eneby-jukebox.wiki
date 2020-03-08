@@ -2,6 +2,8 @@
 
 This setup routes the audio to a bluetooth device.
 
+todo: https://github.com/bablokb/pi-btaudio
+
 ## Install
 
 Bluealsa needs to be installed:
