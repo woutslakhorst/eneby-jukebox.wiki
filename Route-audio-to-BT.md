@@ -2,7 +2,7 @@
 
 This setup routes the audio to a bluetooth device.
 
-todo: https://github.com/bablokb/pi-btaudio
+todo: https://github.com/bablokb/pi-btaudio << works!!
 
 ## Install
 
