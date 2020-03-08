@@ -15,6 +15,14 @@ in short:
 
 Mopidy requires extensions, backend and frontend (https://mopidy.com/ext/). I installed the *spotify* backend and the *Mopidy-Musicbox-Webclient* frontend. After installing the spotify backend it must also be configured. This can be found on the extension page.
 
+## Spotify
+
+To make the spotify extension work, some extra stuff has to be done: `https://pyspotify.readthedocs.io/en/latest/installation/` and:
+
+```
+sudo apt-get install libspotify12
+```
+
 ## Web access
 
 Mopidy will, by default, only be accessible on localhost(:6680). Since it won't be accessible from outside, I tunneled to my Pi and forwarded port 6680
