@@ -6,7 +6,7 @@ I used a Rasbian Buster image from https://www.raspberrypi.org/downloads/raspbia
 
 ## Ssh
 
-After that I mount it on my Mac and added a empty file `ssh` in the boot partition. This enables ssh access for the `pi` user with `raspberry` as password. After unmounting and inserting the SD-card into the Pi, I used a LAN connection to get initial access. Once connected I started up `raspi-config`
+After that I mount it on my Mac and added an empty file `ssh` in the boot partition. This enables ssh access for the `pi` user with `raspberry` as password. After unmounting and inserting the SD-card into the Pi, I used a LAN connection to get initial access. Once connected I started up `raspi-config`
 
 ```
 sudo raspi-config
@@ -14,4 +14,18 @@ sudo raspi-config
 
 In the config I've setup the wifi network.
 
-These steps should provide with a base to work with.
+## Wifi
+
+The second version uses a Raspberry pi zero, so in addition access to Wifi has to be arranged before hand. This can be done by adding the file `wpa_supplicant.conf` to `/boot`:
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=GB
+
+network={
+	ssid="WiFi SSID"
+	psk="WPA/WPA2 passphrase"
+	key_mgmt=WPA-PSK
+}
+```
