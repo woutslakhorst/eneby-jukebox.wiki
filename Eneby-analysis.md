@@ -3,6 +3,8 @@
 ## Power
 The Eneby runs on 18V, so some conversion to the Pi's 5.1V is needed.
 
+How convenient: https://www.tinytronics.nl/shop/nl/step-down/dc-dc-step-down-buck-converter-2a-5v-met-usb
+
 ## Space
 The Pi fits inside the battery module. The pins on the headers should be very short though. Also heat might become a problem? (Some holes might fix that). The RFID reader should fit somewhere...
 
