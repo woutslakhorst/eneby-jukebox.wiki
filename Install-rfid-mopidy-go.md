@@ -44,7 +44,8 @@ mappings:
   "0001691887": "STOP"
   "0001698350": "EXIT"
   "0001700873": "NEXT"
+  "0001706370": "PREV"
 ``` 
 
-Where each index is a card number and the value is a spotify URI or the hardcoded `STOP`, `NEXT` or `EXIT`
+Where each index is a card number and the value is a spotify URI or the hardcoded `STOP`, `NEXT`, `PREV` or `EXIT`
 
