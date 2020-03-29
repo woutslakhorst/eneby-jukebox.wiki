@@ -2,13 +2,17 @@
 
 ## Connecting pins
 
-I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 12 and TX to pin 11 (GPIO 0-1).
+I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 12 and TX to pin 11 (GPIO 0-1). A logical voltage converter has to be used to go from 5V to 3.3V.
 
 Background info on https://www.raspberrypi.org/documentation/configuration/uart.md
 
 ## Configure Pi
 
 UART first has to be enabled via by adding `dtoverlay=uart2` to `/boot/config.txt`.
+
+## Testing
+
+https://unix.stackexchange.com/questions/42376/reading-from-serial-from-linux-command-line
 
 # Prototype (old)
 
