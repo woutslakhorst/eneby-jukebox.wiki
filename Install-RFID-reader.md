@@ -8,7 +8,7 @@ Background info on https://www.raspberrypi.org/documentation/configuration/uart.
 
 ## Configure Pi
 
-UART first has to be enabled via by adding `enable_uart=1` to `/boot/config.txt`.
+UART first has to be enabled via by adding `dtoverlay=uart2` to `/boot/config.txt`.
 
 # Prototype (old)
 
