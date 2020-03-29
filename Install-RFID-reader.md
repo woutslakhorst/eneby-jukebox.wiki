@@ -4,6 +4,8 @@
 
 I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 10 and TX to pin 8.
 
+Background info on https://www.raspberrypi.org/documentation/configuration/uart.md
+
 ## Configure Pi
 
 UART first has to be enabled via by adding `enable_uart=1` to `/boot/config.txt`.
