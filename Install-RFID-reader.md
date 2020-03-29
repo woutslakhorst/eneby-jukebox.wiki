@@ -1,3 +1,17 @@
+# UART rfid reader
+
+## Connecting pins
+
+I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 10 and TX to pin 8.
+
+## Configure Pi
+
+UART first has to be enabled via by adding `enable_uart=1` to `/boot/config.txt`.
+
+# Prototype (old)
+
+The prototype version used a usb reader that identified itself as HID device. Code can be found in the prototype branch.
+
 The cheap RFID reader I got from China doesn't need any installation. It identifies itself as keyboard (HID device). In order to use it, you must find the vendor ID and device ID. When plugged into my Mac I could find it with the `lsusb` utility. For the raspberry I used the script from https://github.com/balag3/RFID_reader. (added as rfid.py in the repo)
 
 In my case the vendor ID is: `ffff` and product ID is: `0035`
