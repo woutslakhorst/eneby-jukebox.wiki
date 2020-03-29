@@ -2,7 +2,7 @@
 
 ## Connecting pins
 
-I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 10 and TX to pin 8.
+I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 12 and TX to pin 11 (GPIO 0-1).
 
 Background info on https://www.raspberrypi.org/documentation/configuration/uart.md
 
