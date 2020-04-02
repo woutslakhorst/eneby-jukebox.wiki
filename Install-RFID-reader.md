@@ -2,9 +2,26 @@
 
 ## Connecting pins
 
-I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 12 and TX to pin 11 (GPIO 0-1). A logical voltage converter has to be used to go from 5V to 3.3V.
+I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 12 and TX to pin 11 (GPIO 0-1). 
 
 Background info on https://www.raspberrypi.org/documentation/configuration/uart.md
+
+### Logical converter
+
+A logical voltage converter has to be used to go from 5V to 3.3V. I used this one: https://www.tinytronics.nl/shop/nl/spanning-converters/level-converters/i2c-uart-bi-directionele-logic-level-converter-5v-3.3v-2-kanaals-met-voeding. 
+
+Connected as:
+
+* AVCC connected to 5V on PI
+* ASCL connected to TX on rfid board 
+* ASDA connected to RX on rfid board 
+* AGND connected to GND on PI
+
+* BVCC not connected
+* BSCL connected to RX pin on PI
+* BSDA connected to TX pin on PI
+* BGND connected to GND on PI
+
 
 ## Configure Pi
 
