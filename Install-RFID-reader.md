@@ -35,8 +35,25 @@ https://unix.stackexchange.com/questions/42376/reading-from-serial-from-linux-co
 
 Using:
 ```
-cat < /dev/ttyS0
+sudo cat /dev/ttyS0
 ```
+
+This gives `3A0019EA2EE7` as output while the number should be 0001698350. It seems some bytes do not get printed.
+I wrote a small program under `/serial-test/` which outputs the bytes as they are read:
+
+```
+02 33 41 30 30 31 39 45  41 32 45 45 37 03        |.3A0019EA2EE7.|
+``` 
+
+According to https://www.mschoeffler.de/2018/01/05/arduino-tutorial-how-to-use-the-rdm630-rdm6300-rfid-reader/ the first `02` is the head byte and simarly `03` is the tail byte. Bytes[1:10] are the data bytes and the remainder two are a checksum. So in the above example
+
+```
+33 41 30 30 31 39 45 41 32 45
+```
+
+is the data of the rfid card. The first two bytes are the version of the tag. The string sequence that corresponds to `30 30 31 39 45 41 32 45` is `0019EA2E` which is the hexadecimal value for `1698350`. 
+
+The checksum value if given by xOr'ing every byte in `41 30 30 31 39 45 41 32 45` which is indeed `45 37`
 
 # Prototype (old)
 
