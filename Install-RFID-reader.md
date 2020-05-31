@@ -53,7 +53,9 @@ According to https://www.mschoeffler.de/2018/01/05/arduino-tutorial-how-to-use-t
 
 is the data of the rfid card. The first two bytes are the version of the tag. The string sequence that corresponds to `30 30 31 39 45 41 32 45` is `0019EA2E` which is the hexadecimal value for `1698350`. 
 
-The checksum value if given by xOr'ing every byte in `33 41 30 30 31 39 45 41 32 45` which is indeed `45 37`
+The checksum value is given by xOr'ing the converted string-to-hex values... 
+
+so `00 xOr 19 xOr EA xOr 2E == E7`
 
 # Prototype (old)
 
