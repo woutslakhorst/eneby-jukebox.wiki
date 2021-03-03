@@ -4,7 +4,7 @@ TODO: scanned HEX is 3A0019FFA874.. ignore 3A, then read 7 bytes!
 
 ## Connecting pins
 
-I used a Grove 125 khz rfid reader. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 10(BCM15) and TX to pin 8(BCM14) (uart). 
+I used a rdm6300-rfid-reader-125khz. The VCC of the device is connected to pin 2 (5V) and the GND is connected to pin 9 (GND). RCV is connected to pin 10(BCM15) and TX to pin 8(BCM14) (uart). 
 
 Background info on https://www.raspberrypi.org/documentation/configuration/uart.md
 
