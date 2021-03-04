@@ -14,7 +14,7 @@ If `$gopath/bin` has been added to your path then the executable should be avail
 
 ## Install service
 
-The executable should be started when the system starts up. Therefore I added a `rfid-mopidy.service` file in the repo. It has to be copied to the Pi and can be enabled via:
+The executable should be started when the system starts up. Therefore I added a `rfid-mopidy.service` file in the repo. It has to be copied to the Pi (/lib/systemd/system/) and can be enabled via:
 
 ```
 sudo systemctl daemon-reload
